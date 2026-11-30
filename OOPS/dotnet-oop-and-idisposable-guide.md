@@ -1,7 +1,4 @@
-# .NET Object-Oriented Programming (OOP) & Resource Management Guide
-
-This comprehensive guide covers the foundational pillars of Object-Oriented Programming in C#/.NET, advanced runtime concepts, SOLID principles, `IDisposable` resource cleanup, and a complete runnable single-file example.
-
+# .NET Object-Oriented Programming (OOP) 
 ---
 
 ## 1. C# Abstraction

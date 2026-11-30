@@ -1,5 +1,7 @@
 # C# Extension Methods: Concept and Code Demo
 
+
+
 ## What Are Extension Methods?
 **Extension methods** let you "add" new methods to existing types—such as `string`, `int`, interfaces like `IEnumerable<T>`, or third-party classes—without changing their source code, recompiling them, or creating new child classes.
 
