@@ -1,0 +1,8 @@
+{
+    "azureFunctions.deploySubpath": "Azure/FunctionPracticeApp/bin/Release/net10.0/publish",
+    "azureFunctions.projectLanguage": "C#",
+    "azureFunctions.projectRuntime": "~4",
+    "debug.internalConsoleOptions": "neverOpen",
+    "azureFunctions.projectSubpath": "Azure/FunctionPracticeApp",
+    "azureFunctions.preDeployTask": "publish (functions)"
+}
